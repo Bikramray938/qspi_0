@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" thread-count="5" parallel="tests">
+  <test name="Test-chrome">
+  	<parameter name="browser" value="chrome"></parameter>
+    <classes>
+      <class name="organizationModule.OrganizationModuleTest"/>
+    </classes>
+  </test> <!-- Test -->
+  <test name="Test-edge">
+  	<parameter name="browser" value="chrome"></parameter>
+    <classes>
+      <class name="contactModule.ContactModuleTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
